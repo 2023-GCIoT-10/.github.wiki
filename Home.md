@@ -2,6 +2,11 @@ Welcome to the .github wiki!
 
 # Wi-Fi based Indoor Navigation System For Android
 
+## Beginning..
+
+### Goal
+
+### Proposal
 
 ### Tools
 
@@ -10,6 +15,9 @@ Welcome to the .github wiki!
 * Firebase - Data store
 ###
 * Fingerprinting - Sensing Wi-Fi
+
+### Blueprint
+<img width="711" alt="ai공학관 blueprint" src="https://github.com/2023-GCIoT-10/.github/assets/84459510/7b5faa4d-87b5-4bc7-a71f-c2b32805d2a4">
 
 
 ## 10th Week
