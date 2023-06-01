@@ -1,8 +1,21 @@
 Welcome to the .github wiki!
 
-# 10th Week
+# Wi-Fi based Indoor Navigation System For Android
+
+
+### Tools
+
+* JAVA - for Android Apps and Navigate algorithm
+* Flask - for Server
+* Firebase - Data store
+###
+* Fingerprinting - Sensing Wi-Fi
+
+
+## 10th Week
 
 ### Team composition
+
 * 201935085 유인재
 * 201935091 이동석
 * 201935108 이정하
@@ -11,7 +24,53 @@ Welcome to the .github wiki!
 
 
 
-# 11th Week
+## 11th week
 
 ### Progress
-* Set the role for each members
+
+* Set the Role for each members
+* Create Admin app
+* Create User app
+* Data Collect by Admin app
+* Store Data in Firebase
+
+### Results
+
+파베 데이터 저장 결과 및 어드민 앱 사진
+
+
+
+## 12th week
+
+### Progress
+
+* Implement User app actions
+* Data
+
+### Results
+
+
+
+## 13th week
+
+### Progress
+
+* Implement Flask server
+* Connect API in User app
+* Add Camera in User app
+
+### Results
+
+
+
+## 14th week
+
+### Progress
+
+*
+
+### Results
+
+
+
+
