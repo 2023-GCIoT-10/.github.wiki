@@ -9,7 +9,6 @@ Welcome to the .github wiki!
 * 202035309 김도연
 * 202135504 공예영
 
-***
 
 # 11th Week
 
