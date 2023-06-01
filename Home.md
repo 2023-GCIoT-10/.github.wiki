@@ -2,7 +2,7 @@ Welcome to the .github wiki!
 
 # 10th Week
 
-## Team composition
+### Team composition
 * 201935085 유인재
 * 201935091 이동석
 * 201935108 이정하
@@ -13,4 +13,5 @@ Welcome to the .github wiki!
 
 # 11th Week
 
-## 
+### Progress
+* Set the role for each members
