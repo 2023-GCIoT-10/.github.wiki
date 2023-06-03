@@ -6,7 +6,7 @@ Welcome to the .github wiki!
 
 ### Goal
 
-### Proposal
+Develop Android application for **Indoor Navigation Service** for 4th, 5th floor of AI building of Gachon Univ. , using Wi-Fi and sensors
 
 ### Tools
 
@@ -44,7 +44,8 @@ Welcome to the .github wiki!
 
 ### Results
 
-파베 데이터 저장 결과 및 어드민 앱 사진
+###
+###
 
 
 
@@ -68,7 +69,8 @@ Welcome to the .github wiki!
 * Add Camera in User app
 
 ### Results
-
+### 
+### 
 
 
 ## 14th week
@@ -78,7 +80,7 @@ Welcome to the .github wiki!
 *
 
 ### Results
-
+### 
 
 
 
